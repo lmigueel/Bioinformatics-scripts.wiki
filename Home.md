@@ -1,0 +1,11 @@
+Welcome to the Bioinformatics-scripts wiki! Let's explain all the repositories.
+
+1. Repository:  [/ySGD_converter](https://github.com/lmigueel/Bioinformatics-scripts/tree/main/ySGDconverter)
+
+A converter from Saccharomyces Genome Database (SGD) ID to Gene name and vice versa.
+### Option 1: Convert SGDID to Gene name
+### Option 2: Convert Gene name to SGDID
+### examples in [usage.py](https://github.com/lmigueel/Bioinformatics-scripts/blob/main/ySGDconverter/usage.py)
+
+
+
