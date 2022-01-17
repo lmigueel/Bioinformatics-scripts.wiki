@@ -7,7 +7,7 @@ Welcome to the Bioinformatics-scripts wiki! Let's explain all the repositories.
 - Option 2: Convert Gene name to SGDID
 - Examples in [usage.py](https://github.com/lmigueel/Bioinformatics-scripts/blob/main/ySGDconverter/usage.py)
 
-**2. Script: [topGO.R](https://github.com/lmigueel/Bioinformatics-scripts/blob/main/topGO.R)
+**2. Script: [topGO.R](https://github.com/lmigueel/Bioinformatics-scripts/blob/main/topGO.R)**
   
   R script to execute a gene set enrichment analysis
 
