@@ -11,7 +11,7 @@ Welcome to the Bioinformatics-scripts wiki! Let's explain all the repositories.
   
   R script to execute a gene set enrichment analysis
 
-**3. Script: [Manipulação de vias KEGG em python]()**
+**3. Script: [Manipulação de vias KEGG em python](https://github.com/lmigueel/Bioinformatics-scripts/tree/main/Manipulating_KEGG_maps)**
 
 Want to manipulate KEGG pathways using Python? Search for genes in any pathway, reactions, maps and more? I leave you a script.
 Manipulation performed by two packages: Biopython and Bioservices.
