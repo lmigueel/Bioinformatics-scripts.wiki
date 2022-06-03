@@ -13,8 +13,8 @@ Welcome to the Bioinformatics-scripts wiki! Let's explain all the repositories.
 
 **3. Script: [Manipulação de vias KEGG em python](https://github.com/lmigueel/Bioinformatics-scripts/tree/main/Manipulating_KEGG_maps)**
 
-Want to manipulate KEGG pathways using Python? Search for genes in any pathway, reactions, maps and more? I leave you a script.
-Manipulation performed by two packages: Biopython and Bioservices.
+  Manipulating KEGG pathways using Python. Including search for genes in any pathway, reactions, maps and more. I leave you a script.
+  Manipulation performed by two packages: Biopython and Bioservices.
 
 **4. Script: [DESeq2.R](https://github.com/lmigueel/Bioinformatics-scripts/blob/main/DESeq2_script.R)**
 
