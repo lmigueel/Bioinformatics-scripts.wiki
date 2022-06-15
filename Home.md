@@ -20,6 +20,6 @@ Welcome to the Bioinformatics-scripts wiki! Let's explain all the repositories.
 
   R script for differential expression analysis using DESeq2
 
-**5. Script: [NetworkX analysis](https://github.com/lmigueel/Bioinformatics-scripts/blob/main/STRING_PPI_analysis_networkx.py)
+**5. Script: [NetworkX analysis](https://github.com/lmigueel/Bioinformatics-scripts/blob/main/STRING_PPI_analysis_networkx.py)**
 
   Python script for networkX analysis using STRING database
