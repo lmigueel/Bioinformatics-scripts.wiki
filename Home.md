@@ -27,3 +27,11 @@ Welcome to the Bioinformatics-scripts wiki! Let's explain all the repositories.
 **6. Script: [WGCNA analysis](https://github.com/lmigueel/Bioinformatics-scripts/blob/main/wgcna.R)**
 
   R script for WGCNA analysis, including module detection, network construction and traits association
+
+  Python script for networkX analysis using STRING database
+
+**7. Script: [Finding gaps and indels of best HSP (lowest e-value) in blast XML file](https://github.com/lmigueel/Bioinformatics-scripts/blob/main/filter_best_hsp_blastp.py)**
+
+A script that takes the .XML files generated when someone performs a BlastP against our dataset and prints as output a text file containing the position of the gaps and indels that were found in the alignment, with the position of these mutations and what was the replacement of amino acids preferably in the A123B format, where "A" is the amino acid in the reference sequence, "123" is the position in the alignment, and "B" is the amino acid in the query sequence.
+
+Another script reports all gaps and indels in all HSP, not only in the best. It's found [here](https://github.com/lmigueel/Bioinformatics-scripts/blob/main/filter_all_hsp_blastp.py).
